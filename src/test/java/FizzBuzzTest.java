@@ -1,3 +1,4 @@
+import org.junit.jupiter.api.Nested;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -17,17 +18,20 @@ public class FizzBuzzTest {
         assertEquals("2", result);
     }
 
-    @Test
-    void shouldBeFizzwhen3() {
-        FizzBuzz fizzBuzz = new FizzBuzz();
-        String result = fizzBuzz.run(3);
-        assertEquals("Fizz", result);
-    }
+    @Nested
+    class MultipleOfThree {
+        @Test
+        void shouldBeFizzwhen3() {
+            FizzBuzz fizzBuzz = new FizzBuzz();
+            String result = fizzBuzz.run(3);
+            assertEquals("Fizz", result);
+        }
 
-    @Test
-    void shouldBeFizzwhen6() {
-        FizzBuzz fizzBuzz = new FizzBuzz();
-        String result = fizzBuzz.run(6);
-        assertEquals("Fizz", result);
+        @Test
+        void shouldBeFizzwhen6() {
+            FizzBuzz fizzBuzz = new FizzBuzz();
+            String result = fizzBuzz.run(6);
+            assertEquals("Fizz", result);
+        }
     }
 }
