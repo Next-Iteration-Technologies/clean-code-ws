@@ -16,4 +16,18 @@ public class FizzBuzzTest {
         String result = fizzBuzz.run(2);
         assertEquals("2", result);
     }
+
+    @Test
+    void shouldBeFizzwhen3() {
+        FizzBuzz fizzBuzz = new FizzBuzz();
+        String result = fizzBuzz.run(3);
+        assertEquals("Fizz", result);
+    }
+
+    @Test
+    void shouldBeFizzwhen6() {
+        FizzBuzz fizzBuzz = new FizzBuzz();
+        String result = fizzBuzz.run(6);
+        assertEquals("Fizz", result);
+    }
 }
