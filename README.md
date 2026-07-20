@@ -5,20 +5,13 @@ Java clean code workshop. Practise writing small, readable code with tests.
 ## Prerequisites
 
 - JDK 17 or newer
+- Apache Maven 3.9 or newer
 - Git
-
-Gradle is included via the wrapper (`gradlew`). You do not need a separate Gradle install.
 
 ## Run the tests
 
 ```bash
-./gradlew test
-```
-
-On Windows:
-
-```bat
-gradlew.bat test
+mvn test
 ```
 
 ## Project layout
